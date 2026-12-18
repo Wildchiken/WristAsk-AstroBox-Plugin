@@ -1,0 +1,20 @@
+{
+    "name": "腕问",
+    "icon": "icon.png",
+    "version": "0.9.0",
+    "description": "腕问的手机端：填 Key、看对话、在手机上接着问。支持 DeepSeek、通义、Kimi、智谱，或 OpenAI / Anthropic / Gemini 格式的接口。",
+    "author": "Wildchiken",
+    "website": "https://github.com/Wildchiken/WristAsk-AstroBox-Plugin",
+    "entry": "wristask.wasm",
+    "wasi_version": 2,
+    "api_level": 3,
+    "permissions": [
+        "network",
+        "device",
+        "interconnect",
+        "register_interconnect_recv",
+        "thirdpartyapp",
+        "clipboard.write"
+    ],
+    "additional_files": []
+}
